@@ -1,0 +1,4 @@
+Claude AI Usage:
+- Coding & debugging issues in Rust concerning compiling & syntax errors
+- Rewriting the readme.md to sound more proffesional
+
