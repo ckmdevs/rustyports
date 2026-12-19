@@ -1,0 +1,6 @@
+# Npcap SDK import libraries (wpcap.lib, Packet.lib) are kept in ./lib
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-L", "native=lib"]
+
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-L", "native=lib"]
