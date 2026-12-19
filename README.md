@@ -1,3 +1,5 @@
+*Note: No longer maintained!*
+
 <img width="1280" height="170" alt="image" src="https://github.com/user-attachments/assets/ce78c0bc-66f8-41fb-8a87-6b5c895e5a76" />
 
 # RustyPorts 🕵️‍♂️⚙️
